@@ -16,6 +16,21 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - **API codegen**: Orval (from OpenAPI spec)
 - **Build**: esbuild (CJS bundle)
 
+## Artifacts
+
+### Portfolio (`artifacts/portfolio`)
+- Personal portfolio website for Rached Masri (QA Engineer)
+- React + Vite + Tailwind CSS + Framer Motion
+- Single-page app at `/` with 7 sections: Hero, About, Skills, Experience, Projects, Education, Contact
+- Dark navy theme with electric cyan accents
+- Sticky navbar with active section highlighting
+- Scroll-triggered animations via framer-motion
+- No backend — frontend-only
+
+### API Server (`artifacts/api-server`)
+- Express 5 backend at `/api`
+- Shared backend service for the monorepo
+
 ## Key Commands
 
 - `pnpm run typecheck` — full typecheck across all packages
